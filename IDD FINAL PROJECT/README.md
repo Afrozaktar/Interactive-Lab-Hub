@@ -176,21 +176,3 @@ Voice recognition was less reliable in a crowded demonstration space because sur
 ## 10. Conclusion
 
 NIMO demonstrates how an AI service can be connected to a physical, expressive device. The project moved from a basic voice chatbot to a walking robot that can speak, display feedback, perform gestures, and control a real household appliance. The staged development process made it possible to isolate network, audio, motion, and relay problems before combining them into the final interactive system.
-
-
-
-
-
-
-## 9. Project deliverables checklist
-
-- [x] Project plan and system goal
-- [x] Functioning interactive robot
-- [x] Documentation of the design and build process
-- [x] Archive structure for code, tools, and design patterns
-- [x] Testing and limitations
-- [ ] Add the final report figures to `images/`
-- [ ] Add or link the complete testing video in `videos/` or the media section
-
-
-

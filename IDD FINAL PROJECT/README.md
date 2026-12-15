@@ -118,7 +118,7 @@ https://drive.google.com/file/d/1lVmLCJkpbc34dthKRYFVepodHlOvppDJ/view?usp=shari
 
 <img width="865" height="532" alt="image" src="https://github.com/user-attachments/assets/bde406bf-8e3c-4dd0-b989-276c8266ecba" />
 
-Figure 8. Shows Relay Circuit which control the AC light
+Figure 7. Shows Relay Circuit which control the AC light
 
 
 ### Stage 4 — Complete integration
@@ -128,7 +128,7 @@ Finally, I combined voice conversation, display feedback, servo movement, and re
 <br>
 <img width="500" height="364" alt="image" src="https://github.com/user-attachments/assets/53dca68c-14df-447b-ab5c-2675feb5b75e" />
 
-*Figure 10. Fully assembled NIMO showing the robot body, display, audio components, servo mechanisms, wiring, and relay control system with light on and off.*
+*Figure 8. Fully assembled NIMO showing the robot body, display, audio components, servo mechanisms, wiring, and relay control system with light on and off.*
 
 *Video link*
 
